@@ -44,6 +44,13 @@ export interface BrandLinks {
   barbours: string;
   bold: string;
   proton: string;
+  pinkCheeks: string;
+  gocase: string;
+  colaEDecora: string;
+  denavita: string;
+  bioBio: string;
+  oceane: string;
+  starlink: string;
   protonMail: string;
   protonPass: string;
   protonDrive: string;
@@ -126,6 +133,13 @@ export const brandLinks: BrandLinks = {
   protonPass: 'https://go.getproton.me/SH39M',
   protonDrive: 'https://go.getproton.me/SH39N',
   protonLumo: 'https://go.getproton.me/SH39O',
+  pinkCheeks: 'https://pinkcheeks.com.br/',
+  gocase: 'https://gocase.gogroup.com.br/emcasacomcecilia',
+  colaEDecora: 'https://www.lojacolaedecora.com.br/',
+  denavita: 'https://denavita.gogroup.com.br/emcasacomcecilia',
+  bioBio: 'https://biobio.com.br/',
+  oceane: 'https://www.oceane.com.br/?utmi_pc=emcasa',
+  starlink: 'https://starlink.com/?referral=RC-DF-17132118-63432-88',
   lejour:
     'https://painel.lejour.com.br/onboarding/inicio?affiliate=emcasacomcecilia&source=the-coachers',
   magalu: 'https://www.magazinevoce.com.br/magazineemcasacomcecilia/',

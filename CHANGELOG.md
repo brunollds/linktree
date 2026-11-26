@@ -8,6 +8,8 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ### Added
 
+- Cupons Pink Cheeks (PNK-EMCASACOMCECILIA, 10%), Gocase (CECILIAA, 5%), Cola e Decora (EMCASACOMCECILIA, 10%), Denavita (EMCASA, 10%), BioBio (EMCASABIOBIO, 10%) e Océane (EMCASA, 10%), com os links do site principal sem alteração.
+- Starlink como ticket de indicação, com "R$ 200" em destaque para quem assina pela primeira vez, sem ser chamada de cupom.
 - Cupons BAW Clothing (BAWEMCASACOMCECILIA, 10%), L'Amazonie (CECILIA, 5%), Rituária (EMCASA, 10%), Adaptogen (CECILIA, 10%), Barbour's Beauty (CECILIALINHARES, 10%) e BOLD Snacks (CECILIA15, 20%), com os links do site principal sem alteração.
 - Proton com ticket "até 75% OFF" que abre um painel com um link por produto (VPN, Mail, Pass, Drive e Lumo), sem código e sem ser chamada de cupom, antes da Lejour.
 - Cupons La Ganexa (CECILIA, 10% OFF) e Prohall (CECILIAMC, até 10% OFF) na seção de cupons.

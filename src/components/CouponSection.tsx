@@ -335,6 +335,57 @@ const partners: Partner[] = [
     logo: '/images/logo-bold.png',
   },
   {
+    name: 'Pink Cheeks',
+    description: 'Protetor solar',
+    couponCode: 'PNK-EMCASACOMCECILIA',
+    codeBreakAt: 10,
+    benefit: '10% OFF',
+    href: brandLinks.pinkCheeks,
+    logo: '/images/logo-pinkcheeks.png',
+  },
+  {
+    name: 'Gocase',
+    description: 'Capinhas e garrafas',
+    couponCode: 'CECILIAA',
+    benefit: '5% OFF',
+    href: brandLinks.gocase,
+    logo: '/images/logo-gocase.png',
+  },
+  {
+    name: 'Cola e Decora',
+    description: 'Decoração infantil',
+    couponCode: 'EMCASACOMCECILIA',
+    codeBreakAt: 9,
+    benefit: '10% OFF',
+    href: brandLinks.colaEDecora,
+    logo: '/images/logo-colaedecora.png',
+  },
+  {
+    name: 'Denavita',
+    description: 'Vitaminas',
+    couponCode: 'EMCASA',
+    benefit: '10% OFF',
+    href: brandLinks.denavita,
+    logo: '/images/logo-denavita.png',
+  },
+  {
+    name: 'BioBio',
+    description: 'Protetor solar',
+    couponCode: 'EMCASABIOBIO',
+    codeBreakAt: 6,
+    benefit: '10% OFF',
+    href: brandLinks.bioBio,
+    logo: '/images/logo-biobio.png',
+  },
+  {
+    name: 'Océane',
+    description: 'Maquiagem e skincare',
+    couponCode: 'EMCASA',
+    benefit: '10% OFF',
+    href: brandLinks.oceane,
+    logo: '/images/logo-oceane.png',
+  },
+  {
     name: 'SHEIN',
     description: 'Moda, beleza e casa',
     couponCode: SHEIN_CODE,
@@ -541,6 +592,16 @@ function ProtonTicket({ onOpen }: { onOpen: () => void }) {
 
 // Affiliate links with no code of ours: the whole ticket is one link and never says "cupom".
 const referrals: Referral[] = [
+  {
+    // Referral program: R$ 200 for a first-time subscriber who orders through the link.
+    name: 'Starlink',
+    description: 'Internet via satélite',
+    benefit: 'Cliente novo',
+    action: 'R$ 200',
+    href: brandLinks.starlink,
+    logo: '/images/logo-starlink.png',
+    label: 'Starlink: link de indicação, quem assina pela primeira vez ganha R$ 200',
+  },
   {
     name: 'Lejour',
     description: 'Lista de casamento',
