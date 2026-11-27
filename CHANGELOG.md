@@ -39,6 +39,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ### Changed
 
+- Aumentos de Black Friday desde 27/11, sem data de fim e com o chip "Tempo limitado": Rituária e Denavita (EMCASA) e Barbour's Beauty (CECILIALINHARES) com 15% OFF, BOLD Snacks (CECILIA15) com 25% OFF.
 - Toda Up volta a mostrar MAUAD com 10% OFF, sem o chip "Tempo limitado".
 - Toda Up mostra MAUAD com 15% OFF e o chip "Tempo limitado" a partir de 11/11, sem data de fim; códigos com prazo aceitam ficar sem data de fim.
 - I Wanna Sleep mostra CECIEMCASA11 (11% OFF) com o chip "Aumento até 11/11" só em 11/11, até 23h59.

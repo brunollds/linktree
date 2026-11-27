@@ -307,6 +307,14 @@ const partners: Partner[] = [
     benefit: '10% OFF',
     href: brandLinks.rituaria,
     logo: '/images/logo-rituaria.png',
+    limitedCodes: [
+      {
+        // Black Friday increase on the main site (27/11), no end date yet.
+        couponCode: 'EMCASA',
+        benefit: '15% OFF',
+        startsAt: '2026-11-27T00:00:00-03:00',
+      },
+    ],
   },
   {
     name: 'Adaptogen',
@@ -324,6 +332,15 @@ const partners: Partner[] = [
     benefit: '10% OFF',
     href: brandLinks.barbours,
     logo: '/images/logo-barbours.png',
+    limitedCodes: [
+      {
+        // Black Friday increase on the main site (27/11), no end date yet.
+        couponCode: 'CECILIALINHARES',
+        codeBreakAt: 7,
+        benefit: '15% OFF',
+        startsAt: '2026-11-27T00:00:00-03:00',
+      },
+    ],
   },
   {
     // The code says 15 but the store gives 20%, as tested on the main site.
@@ -333,6 +350,14 @@ const partners: Partner[] = [
     benefit: '20% OFF',
     href: brandLinks.bold,
     logo: '/images/logo-bold.png',
+    limitedCodes: [
+      {
+        // Black Friday increase on the main site (27/11), no end date yet.
+        couponCode: 'CECILIA15',
+        benefit: '25% OFF',
+        startsAt: '2026-11-27T00:00:00-03:00',
+      },
+    ],
   },
   {
     name: 'Pink Cheeks',
@@ -367,6 +392,14 @@ const partners: Partner[] = [
     benefit: '10% OFF',
     href: brandLinks.denavita,
     logo: '/images/logo-denavita.png',
+    limitedCodes: [
+      {
+        // Black Friday increase on the main site (27/11), no end date yet.
+        couponCode: 'EMCASA',
+        benefit: '15% OFF',
+        startsAt: '2026-11-27T00:00:00-03:00',
+      },
+    ],
   },
   {
     name: 'BioBio',
