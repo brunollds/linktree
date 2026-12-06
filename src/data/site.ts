@@ -44,6 +44,9 @@ export interface BrandLinks {
   barbours: string;
   bold: string;
   proton: string;
+  zzMall: string;
+  armFitness: string;
+  cicatribem: string;
   pinkCheeks: string;
   gocase: string;
   colaEDecora: string;
@@ -140,6 +143,9 @@ export const brandLinks: BrandLinks = {
   bioBio: 'https://biobio.com.br/',
   oceane: 'https://www.oceane.com.br/?utmi_pc=emcasa',
   starlink: 'https://starlink.com/?referral=RC-DF-17132118-63432-88',
+  zzMall: 'https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia',
+  armFitness: 'https://www.armfitness.com.br/',
+  cicatribem: 'https://cicatribem.com.br/?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA',
   lejour:
     'https://painel.lejour.com.br/onboarding/inicio?affiliate=emcasacomcecilia&source=the-coachers',
   magalu: 'https://www.magazinevoce.com.br/magazineemcasacomcecilia/',

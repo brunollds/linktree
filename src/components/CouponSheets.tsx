@@ -46,11 +46,11 @@ interface ProtonProduct {
 }
 
 const protonProducts: ProtonProduct[] = [
-  { name: 'Proton VPN', detail: 'até 75% OFF', href: brandLinks.proton },
-  { name: 'Proton Mail', detail: 'até 60% OFF', href: brandLinks.protonMail },
-  { name: 'Proton Pass', detail: 'até 60% OFF', href: brandLinks.protonPass },
-  { name: 'Proton Drive', detail: 'até 60% OFF', href: brandLinks.protonDrive },
-  { name: 'Lumo', detail: 'Assistente de IA', href: brandLinks.protonLumo },
+  { name: 'Proton VPN', detail: 'até 70% OFF', href: brandLinks.proton },
+  { name: 'Proton Mail', detail: 'até 80% OFF', href: brandLinks.protonMail },
+  { name: 'Proton Pass', detail: 'até 80% OFF', href: brandLinks.protonPass },
+  { name: 'Proton Drive', detail: 'até 80% OFF', href: brandLinks.protonDrive },
+  { name: 'Lumo', detail: 'até 23% OFF', href: brandLinks.protonLumo },
 ];
 
 const magaluCoupons: MagaluCoupon[] = [

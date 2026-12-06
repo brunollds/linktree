@@ -8,6 +8,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ### Added
 
+- Cupons ZZ Mall (ZZCUPOM43177, até 15%), Arm Fitness (EMCASARM, 5%) e Cicatribem (EMCASACOMCECILIA, 10%), com os links do site principal sem alteração.
 - Cupons Pink Cheeks (PNK-EMCASACOMCECILIA, 10%), Gocase (CECILIAA, 5%), Cola e Decora (EMCASACOMCECILIA, 10%), Denavita (EMCASA, 10%), BioBio (EMCASABIOBIO, 10%) e Océane (EMCASA, 10%), com os links do site principal sem alteração.
 - Starlink como ticket de indicação, com "R$ 200" em destaque para quem assina pela primeira vez, sem ser chamada de cupom.
 - Cupons BAW Clothing (BAWEMCASACOMCECILIA, 10%), L'Amazonie (CECILIA, 5%), Rituária (EMCASA, 10%), Adaptogen (CECILIA, 10%), Barbour's Beauty (CECILIALINHARES, 10%) e BOLD Snacks (CECILIA15, 20%), com os links do site principal sem alteração.
@@ -39,6 +40,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ### Changed
 
+- Revisão dos percentuais pelo site principal: L'Amazonie e Gocase sobem para 12%, BOLD Snacks fica em 10%, os aumentos de Black Friday (Rituária, Barbour's Beauty, Denavita, BOLD e I Wanna Sleep) saem, e a Proton passa a até 80% OFF (VPN até 70%, Mail, Pass e Drive até 80%, Lumo até 23%).
 - Aumentos de Black Friday desde 27/11, sem data de fim e com o chip "Tempo limitado": Rituária e Denavita (EMCASA) e Barbour's Beauty (CECILIALINHARES) com 15% OFF, BOLD Snacks (CECILIA15) com 25% OFF.
 - Toda Up volta a mostrar MAUAD com 10% OFF, sem o chip "Tempo limitado".
 - Toda Up mostra MAUAD com 15% OFF e o chip "Tempo limitado" a partir de 11/11, sem data de fim; códigos com prazo aceitam ficar sem data de fim.

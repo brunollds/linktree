@@ -110,31 +110,6 @@ const partners: Partner[] = [
     benefit: '10% OFF',
     href: brandLinks.iWannaSleep,
     logo: '/images/logo-i-wanna-sleep.avif',
-    limitedCodes: [
-      {
-        couponCode: 'CECIEMCASA15',
-        codeBreakAt: 10,
-        benefit: '15% OFF',
-        startsAt: '2026-11-04T00:00:00-03:00',
-        endsAt: '2026-11-08T23:59:59-03:00',
-      },
-      {
-        // 11.11, sent by the store; not on the main site.
-        couponCode: 'CECIEMCASA11',
-        codeBreakAt: 10,
-        benefit: '11% OFF',
-        startsAt: '2026-11-11T00:00:00-03:00',
-        endsAt: '2026-11-11T23:59:59-03:00',
-      },
-      {
-        // The store's Black Friday, same code.
-        couponCode: 'CECIEMCASA15',
-        codeBreakAt: 10,
-        benefit: '15% OFF',
-        startsAt: '2026-11-26T00:00:00-03:00',
-        endsAt: '2026-11-27T23:59:59-03:00',
-      },
-    ],
   },
   {
     name: 'Insider',
@@ -296,7 +271,7 @@ const partners: Partner[] = [
     name: "L'Amazonie",
     description: 'Skincare',
     couponCode: 'CECILIA',
-    benefit: '5% OFF',
+    benefit: '12% OFF',
     href: brandLinks.lamazonie,
     logo: '/images/logo-lamazonie.png',
   },
@@ -307,14 +282,6 @@ const partners: Partner[] = [
     benefit: '10% OFF',
     href: brandLinks.rituaria,
     logo: '/images/logo-rituaria.png',
-    limitedCodes: [
-      {
-        // Black Friday increase on the main site (27/11), no end date yet.
-        couponCode: 'EMCASA',
-        benefit: '15% OFF',
-        startsAt: '2026-11-27T00:00:00-03:00',
-      },
-    ],
   },
   {
     name: 'Adaptogen',
@@ -332,32 +299,14 @@ const partners: Partner[] = [
     benefit: '10% OFF',
     href: brandLinks.barbours,
     logo: '/images/logo-barbours.png',
-    limitedCodes: [
-      {
-        // Black Friday increase on the main site (27/11), no end date yet.
-        couponCode: 'CECILIALINHARES',
-        codeBreakAt: 7,
-        benefit: '15% OFF',
-        startsAt: '2026-11-27T00:00:00-03:00',
-      },
-    ],
   },
   {
-    // The code says 15 but the store gives 20%, as tested on the main site.
     name: 'BOLD Snacks',
     description: 'Barras de proteína',
     couponCode: 'CECILIA15',
-    benefit: '20% OFF',
+    benefit: '10% OFF',
     href: brandLinks.bold,
     logo: '/images/logo-bold.png',
-    limitedCodes: [
-      {
-        // Black Friday increase on the main site (27/11), no end date yet.
-        couponCode: 'CECILIA15',
-        benefit: '25% OFF',
-        startsAt: '2026-11-27T00:00:00-03:00',
-      },
-    ],
   },
   {
     name: 'Pink Cheeks',
@@ -372,7 +321,7 @@ const partners: Partner[] = [
     name: 'Gocase',
     description: 'Capinhas e garrafas',
     couponCode: 'CECILIAA',
-    benefit: '5% OFF',
+    benefit: '12% OFF',
     href: brandLinks.gocase,
     logo: '/images/logo-gocase.png',
   },
@@ -392,14 +341,6 @@ const partners: Partner[] = [
     benefit: '10% OFF',
     href: brandLinks.denavita,
     logo: '/images/logo-denavita.png',
-    limitedCodes: [
-      {
-        // Black Friday increase on the main site (27/11), no end date yet.
-        couponCode: 'EMCASA',
-        benefit: '15% OFF',
-        startsAt: '2026-11-27T00:00:00-03:00',
-      },
-    ],
   },
   {
     name: 'BioBio',
@@ -417,6 +358,33 @@ const partners: Partner[] = [
     benefit: '10% OFF',
     href: brandLinks.oceane,
     logo: '/images/logo-oceane.png',
+  },
+  {
+    // Not every brand on the site takes the voucher: always "até".
+    name: 'ZZ Mall',
+    description: 'Arezzo, Schutz e Vans',
+    couponCode: 'ZZCUPOM43177',
+    codeBreakAt: 7,
+    benefit: 'até 15% OFF',
+    href: brandLinks.zzMall,
+    logo: '/images/logo-zz-mall.png',
+  },
+  {
+    name: 'Arm Fitness',
+    description: 'Moda fitness',
+    couponCode: 'EMCASARM',
+    benefit: '5% OFF',
+    href: brandLinks.armFitness,
+    logo: '/images/logo-arm-fitness.png',
+  },
+  {
+    name: 'Cicatribem',
+    description: 'Manchas e estrias',
+    couponCode: 'EMCASACOMCECILIA',
+    codeBreakAt: 9,
+    benefit: '10% OFF',
+    href: brandLinks.cicatribem,
+    logo: '/images/logo-cicatribem.png',
   },
   {
     name: 'SHEIN',
@@ -601,7 +569,7 @@ function ProtonTicket({ onOpen }: { onOpen: () => void }) {
       type="button"
       className="ticket coupon-card"
       onClick={onOpen}
-      aria-label="Proton: ver os links de VPN, Mail, Pass, Drive e Lumo, com até 75% OFF"
+      aria-label="Proton: ver os links de VPN, Mail, Pass, Drive e Lumo, com até 80% OFF"
     >
       <span className="ticket-store">
         <span className="ticket-logo">
@@ -613,7 +581,7 @@ function ProtonTicket({ onOpen }: { onOpen: () => void }) {
         </span>
       </span>
       <span className="ticket-stub">
-        <span className="ticket-benefit">até 75% OFF</span>
+        <span className="ticket-benefit">até 80% OFF</span>
         <span className="ticket-code">
           Ver links
           <ChevronRight size={15} strokeWidth={2.4} aria-hidden="true" />
