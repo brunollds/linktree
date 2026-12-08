@@ -207,6 +207,15 @@ const partners: Partner[] = [
     benefit: '10% OFF',
     href: brandLinks.todaUp,
     logo: '/images/logo-toda-up.png',
+    limitedCodes: [
+      {
+        // Flash 12.12, sent by the store: 27% OFF, 32% above R$ 349,90; panties and gift kits excluded.
+        couponCode: 'MAUAD',
+        benefit: 'até 32% OFF',
+        startsAt: '2026-12-08T00:00:00-03:00',
+        endsAt: '2026-12-14T23:59:59-03:00',
+      },
+    ],
   },
   {
     name: 'Petz',

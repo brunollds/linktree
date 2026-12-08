@@ -40,6 +40,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ### Changed
 
+- Toda Up mostra MAUAD com até 32% OFF e o chip "Aumento até 14/12" no Flash 12.12 (08 a 14/12), e volta sozinha aos 10% depois.
 - Revisão dos percentuais pelo site principal: L'Amazonie e Gocase sobem para 12%, BOLD Snacks fica em 10%, os aumentos de Black Friday (Rituária, Barbour's Beauty, Denavita, BOLD e I Wanna Sleep) saem, e a Proton passa a até 80% OFF (VPN até 70%, Mail, Pass e Drive até 80%, Lumo até 23%).
 - Aumentos de Black Friday desde 27/11, sem data de fim e com o chip "Tempo limitado": Rituária e Denavita (EMCASA) e Barbour's Beauty (CECILIALINHARES) com 15% OFF, BOLD Snacks (CECILIA15) com 25% OFF.
 - Toda Up volta a mostrar MAUAD com 10% OFF, sem o chip "Tempo limitado".
