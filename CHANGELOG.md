@@ -8,6 +8,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ### Added
 
+- Cupom Philips Walita (WLEMCASACOMCECILIA, 12% OFF), com o link do site principal sem alteração.
 - Gocase com aumento para 15% OFF (CECILIAA) até 10/12, voltando sozinho para 12% depois.
 - Cupons ZZ Mall (ZZCUPOM43177, até 15%), Arm Fitness (EMCASARM, 5%) e Cicatribem (EMCASACOMCECILIA, 10%), com os links do site principal sem alteração.
 - Cupons Pink Cheeks (PNK-EMCASACOMCECILIA, 10%), Gocase (CECILIAA, 5%), Cola e Decora (EMCASACOMCECILIA, 10%), Denavita (EMCASA, 10%), BioBio (EMCASABIOBIO, 10%) e Océane (EMCASA, 10%), com os links do site principal sem alteração.

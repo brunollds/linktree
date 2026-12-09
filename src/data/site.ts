@@ -38,6 +38,7 @@ export interface BrandLinks {
   laGanexa: string;
   prohall: string;
   baw: string;
+  walita: string;
   lamazonie: string;
   rituaria: string;
   adaptogen: string;
@@ -125,6 +126,7 @@ export const brandLinks: BrandLinks = {
   laGanexa: 'https://lojalaganexa.com.br/',
   prohall: 'https://lojaprohall.com.br/',
   baw: 'https://www.bawclothing.com.br/',
+  walita: 'https://www.walita.com.br/?utm_content=WLEMCASACOMCECILIA&utm_source=eless&utm_medium=afiliados',
   lamazonie: 'https://www.lamazonie.com.br/',
   rituaria: 'https://www.rituaria.com.br/',
   adaptogen: 'https://www.adaptogen.com.br/?parceiro=CECILIA',

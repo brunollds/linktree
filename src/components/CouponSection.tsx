@@ -277,6 +277,15 @@ const partners: Partner[] = [
     logo: '/images/logo-baw.png',
   },
   {
+    name: 'Philips Walita',
+    description: 'Airfryers e cafeteiras',
+    couponCode: 'WLEMCASACOMCECILIA',
+    codeBreakAt: 8,
+    benefit: '12% OFF',
+    href: brandLinks.walita,
+    logo: '/images/logo-walita.png',
+  },
+  {
     name: "L'Amazonie",
     description: 'Skincare',
     couponCode: 'CECILIA',
