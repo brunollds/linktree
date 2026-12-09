@@ -277,6 +277,14 @@ const partners: Partner[] = [
     logo: '/images/logo-baw.png',
   },
   {
+    name: 'Blumi',
+    description: 'Leggings e moda praia',
+    couponCode: 'MAUAD',
+    benefit: '20% OFF',
+    href: brandLinks.blumi,
+    logo: '/images/logo-blumi.png',
+  },
+  {
     name: 'Philips Walita',
     description: 'Airfryers e cafeteiras',
     couponCode: 'WLEMCASACOMCECILIA',

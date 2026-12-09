@@ -47,6 +47,7 @@ export interface BrandLinks {
   proton: string;
   zzMall: string;
   armFitness: string;
+  blumi: string;
   cicatribem: string;
   pinkCheeks: string;
   gocase: string;
@@ -146,7 +147,8 @@ export const brandLinks: BrandLinks = {
   oceane: 'https://www.oceane.com.br/?utmi_pc=emcasa',
   starlink: 'https://starlink.com/?referral=RC-DF-17132118-63432-88',
   zzMall: 'https://zzmall.com.br/?influ=zzcecilia&utm_source=flipnet&utm_content=zzcecilia',
-  armFitness: 'https://www.armfitness.com.br/',
+  armFitness: 'https://go.usepeach.app/emcasacomcecilia/armfitness',
+  blumi: 'https://useblumi.com/discount/MAUAD?redirect=/embaixadorasblumi',
   cicatribem: 'https://cicatribem.com.br/?utm_source=inbazz&utm_medium=EMCASACOMCECILIA&utm_campaign=CAMPANHA',
   lejour:
     'https://painel.lejour.com.br/onboarding/inicio?affiliate=emcasacomcecilia&source=the-coachers',
