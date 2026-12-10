@@ -250,6 +250,15 @@ const partners: Partner[] = [
     benefit: '5% OFF',
     href: brandLinks.simpleOrganic,
     logo: '/images/logo-simple-organic.png',
+    limitedCodes: [
+      {
+        // Temporary increase, no end date given by the store: remove this entry when it ends.
+        couponCode: 'S-EMCASACOMCECILIA',
+        codeBreakAt: 8,
+        benefit: '10% OFF',
+        startsAt: '2026-12-09T00:00:00-03:00',
+      },
+    ],
   },
   {
     name: 'HolyFoods',
