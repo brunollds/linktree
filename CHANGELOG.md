@@ -43,6 +43,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ### Changed
 
+- Gocase sobe para 20% OFF (CECILIAA, compras a partir de R$ 99,90), igual ao site principal; o aumento temporário de 15% até 10/12 sai do código.
 - Simple Organic sobe temporariamente para 10% OFF, com o chip "Tempo limitado" até a loja encerrar o aumento.
 - Arm Fitness passa a abrir pelo link de afiliado da Peach, igual ao site principal.
 - Toda Up mostra MAUAD com até 32% OFF e o chip "Aumento até 14/12" no Flash 12.12 (08 a 14/12), e volta sozinha aos 10% depois.

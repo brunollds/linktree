@@ -356,17 +356,9 @@ const partners: Partner[] = [
     name: 'Gocase',
     description: 'Capinhas e garrafas',
     couponCode: 'CECILIAA',
-    benefit: '12% OFF',
+    benefit: '20% OFF',
     href: brandLinks.gocase,
     logo: '/images/logo-gocase.png',
-    limitedCodes: [
-      {
-        couponCode: 'CECILIAA',
-        benefit: '15% OFF',
-        startsAt: '2026-12-08T00:00:00-03:00',
-        endsAt: '2026-12-10T23:59:59-03:00',
-      },
-    ],
   },
   {
     name: 'Cola e Decora',
