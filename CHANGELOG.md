@@ -8,6 +8,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ### Added
 
+- Cupom Gummy (GUMMYEMCASACOMCECILIA, 10% OFF), com o link do site principal sem alteração.
 - Cupom Blumi (MAUAD, 20% OFF), com o link do site principal sem alteração.
 - Cupom Philips Walita (WLEMCASACOMCECILIA, 12% OFF), com o link do site principal sem alteração.
 - Gocase com aumento para 15% OFF (CECILIAA) até 10/12, voltando sozinho para 12% depois.

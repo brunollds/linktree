@@ -286,6 +286,15 @@ const partners: Partner[] = [
     logo: '/images/logo-baw.png',
   },
   {
+    name: 'Gummy',
+    description: 'Suplementos em goma',
+    couponCode: 'GUMMYEMCASACOMCECILIA',
+    codeBreakAt: 10,
+    benefit: '10% OFF',
+    href: brandLinks.gummy,
+    logo: '/images/logo-gummy.png',
+  },
+  {
     name: 'Blumi',
     description: 'Leggings e moda praia',
     couponCode: 'MAUAD',
