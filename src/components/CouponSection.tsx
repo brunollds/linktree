@@ -629,14 +629,14 @@ function ProtonTicket({ onOpen }: { onOpen: () => void }) {
 // Affiliate links with no code of ours: the whole ticket is one link and never says "cupom".
 const referrals: Referral[] = [
   {
-    // Referral program: R$ 200 for a first-time subscriber who orders through the link.
+    // Referral program: R$ 100 for a first-time subscriber who orders through the link.
     name: 'Starlink',
     description: 'Internet via satélite',
     benefit: 'Cliente novo',
-    action: 'R$ 200',
+    action: 'R$ 100',
     href: brandLinks.starlink,
     logo: '/images/logo-starlink.png',
-    label: 'Starlink: link de indicação, quem assina pela primeira vez ganha R$ 200',
+    label: 'Starlink: link de indicação, quem assina pela primeira vez ganha R$ 100',
   },
   {
     name: 'Lejour',
