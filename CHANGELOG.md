@@ -44,6 +44,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ### Changed
 
+- Barbour's Beauty sobe para 15% OFF (compras a partir de R$ 59,90) e Denavita para 12% OFF.
 - Starlink: o bônus de indicação para quem assina pela primeira vez cai de R$ 200 para R$ 100.
 - Gocase sobe para 20% OFF (CECILIAA, compras a partir de R$ 99,90), igual ao site principal; o aumento temporário de 15% até 10/12 sai do código.
 - Simple Organic sobe temporariamente para 10% OFF, com o chip "Tempo limitado" até a loja encerrar o aumento.
