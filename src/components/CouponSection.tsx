@@ -188,7 +188,7 @@ const partners: Partner[] = [
     description: 'Autobronzeador',
     couponCode: 'SKEMCASACOMCECILIA',
     codeBreakAt: 8,
-    benefit: '10% OFF',
+    benefit: '20% OFF',
     href: brandLinks.skelt,
     logo: '/images/logo-skelt.png',
   },
