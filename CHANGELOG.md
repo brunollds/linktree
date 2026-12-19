@@ -45,6 +45,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ### Changed
 
+- Deploy aponta para o IP fixo da hospedagem nova (186.244.156.55); o anterior recusa o login desde a troca de 18/12.
 - Toda Up mostra 15% OFF com o chip "Tempo limitado"; Barbour's Beauty, Denavita e Skelt voltam a 10%.
 - Hostinger vira link de indicação, sem código: a loja retirou o SONAR20 do carrinho e o link aplica os 20%.
 - Skelt sobe de 10% para 20% OFF (SKEMCASACOMCECILIA).

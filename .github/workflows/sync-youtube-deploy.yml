@@ -76,7 +76,7 @@ jobs:
             -i ~/.ssh/id_ed25519 \
             -o BatchMode=yes \
             -o StrictHostKeyChecking=accept-new \
-            u150185510@46.202.145.2 \
+            u150185510@186.244.156.55 \
             "test -d /home/u150185510/domains/emcasacomcecilia.com/public_html/link"
 
       - name: Deploy static build
@@ -84,7 +84,7 @@ jobs:
           rsync -az --delete \
             -e "ssh -p 65002 -i ~/.ssh/id_ed25519 -o StrictHostKeyChecking=accept-new" \
             dist/ \
-            u150185510@46.202.145.2:/home/u150185510/domains/emcasacomcecilia.com/public_html/link/
+            u150185510@186.244.156.55:/home/u150185510/domains/emcasacomcecilia.com/public_html/link/
 
       - name: Check production
         run: curl --fail --silent --show-error --retry 5 https://link.emcasacomcecilia.com/ > /dev/null
