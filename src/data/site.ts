@@ -38,6 +38,11 @@ export interface BrandLinks {
   laGanexa: string;
   prohall: string;
   baw: string;
+  gearUp: string;
+  principessa: string;
+  jolse: string;
+  webContinental: string;
+  kokeshi: string;
   gummy: string;
   walita: string;
   lamazonie: string;
@@ -128,6 +133,11 @@ export const brandLinks: BrandLinks = {
   laGanexa: 'https://lojalaganexa.com.br/',
   prohall: 'https://lojaprohall.com.br/',
   baw: 'https://www.bawclothing.com.br/',
+  gearUp: 'https://www.dpbolvw.net/click-101916546-17235979',
+  principessa: 'https://www.lojaprincipessa.com.br/',
+  jolse: 'https://jolse.com/',
+  webContinental: 'https://www.webcontinental.com.br/?utm_medium=emcasacomcecilia&utm_campaign=inbazz',
+  kokeshi: 'https://kokeshi.gogroup.com.br/emcasacomcecilia',
   gummy: 'https://www.gummy.com.br/',
   walita: 'https://www.walita.com.br/?utm_content=WLEMCASACOMCECILIA&utm_source=eless&utm_medium=afiliados',
   lamazonie: 'https://www.lamazonie.com.br/',

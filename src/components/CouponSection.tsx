@@ -209,11 +209,10 @@ const partners: Partner[] = [
     logo: '/images/logo-toda-up.png',
     limitedCodes: [
       {
-        // Flash 12.12, sent by the store: 27% OFF, 32% above R$ 349,90; panties and gift kits excluded.
+        // Temporary increase, no end date given by the store: remove this entry when it ends.
         couponCode: 'MAUAD',
-        benefit: 'até 32% OFF',
-        startsAt: '2026-12-08T00:00:00-03:00',
-        endsAt: '2026-12-14T23:59:59-03:00',
+        benefit: '15% OFF',
+        startsAt: '2026-12-15T18:00:00-03:00',
       },
     ],
   },
@@ -269,14 +268,6 @@ const partners: Partner[] = [
     logo: '/images/logo-holyfoods.png',
   },
   {
-    name: 'Hostinger',
-    description: 'Sites e domínios',
-    couponCode: 'SONAR20',
-    benefit: '20% OFF',
-    href: brandLinks.hostinger,
-    logo: '/images/logo-hostinger.png',
-  },
-  {
     name: 'BAW Clothing',
     description: 'Streetwear',
     couponCode: 'BAWEMCASACOMCECILIA',
@@ -284,6 +275,49 @@ const partners: Partner[] = [
     benefit: '10% OFF',
     href: brandLinks.baw,
     logo: '/images/logo-baw.png',
+  },
+  {
+    name: 'GearUP',
+    description: 'Menos ping nos jogos',
+    couponCode: 'SONAR10',
+    benefit: '10% OFF',
+    href: brandLinks.gearUp,
+    logo: '/images/logo-gearup.png',
+  },
+  {
+    name: 'Principessa',
+    description: 'Alfaiataria feminina',
+    couponCode: 'CECIPSSA',
+    benefit: '10% OFF',
+    href: brandLinks.principessa,
+    logo: '/images/logo-principessa.png',
+  },
+  {
+    // Goes in the Reward code field at checkout and adds up with the store's own coupon: never called a coupon.
+    name: 'JOLSE',
+    description: 'Use no Reward code',
+    couponCode: 'CECILIA',
+    codeNoun: 'Reward Code',
+    benefit: '5% OFF',
+    href: brandLinks.jolse,
+    logo: '/images/logo-jolse.png',
+  },
+  {
+    // The code only works on the Gallant appliances the store picked.
+    name: 'WebContinental',
+    description: 'Eletros Gallant',
+    couponCode: 'EMCASA',
+    benefit: 'R$ 30 OFF',
+    href: brandLinks.webContinental,
+    logo: '/images/logo-webcontinental.png',
+  },
+  {
+    name: 'Kokeshi',
+    description: 'Skincare japonês',
+    couponCode: 'CECILIAM',
+    benefit: '10% OFF',
+    href: brandLinks.kokeshi,
+    logo: '/images/logo-kokeshi.png',
   },
   {
     name: 'Gummy',
@@ -340,7 +374,7 @@ const partners: Partner[] = [
     description: 'Body splash',
     couponCode: 'CECILIALINHARES',
     codeBreakAt: 7,
-    benefit: '15% OFF',
+    benefit: '10% OFF',
     href: brandLinks.barbours,
     logo: '/images/logo-barbours.png',
   },
@@ -382,7 +416,7 @@ const partners: Partner[] = [
     name: 'Denavita',
     description: 'Vitaminas',
     couponCode: 'EMCASA',
-    benefit: '12% OFF',
+    benefit: '10% OFF',
     href: brandLinks.denavita,
     logo: '/images/logo-denavita.png',
   },
@@ -646,6 +680,16 @@ const referrals: Referral[] = [
     href: brandLinks.starlink,
     logo: '/images/logo-starlink.png',
     label: 'Starlink: link de indicação, quem assina pela primeira vez ganha R$ 100',
+  },
+  {
+    // The store dropped SONAR20 as a typed code; the link still applies the 20% to new plans of 12 months or more.
+    name: 'Hostinger',
+    description: 'Sites e hospedagem',
+    benefit: '20% OFF',
+    action: 'Ver planos',
+    href: brandLinks.hostinger,
+    logo: '/images/logo-hostinger.png',
+    label: 'Hostinger: link de indicação, 20% OFF em plano novo de 12 meses ou mais',
   },
   {
     name: 'Lejour',

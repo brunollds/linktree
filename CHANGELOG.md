@@ -8,6 +8,7 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ### Added
 
+- Cupons GearUP (SONAR10, 10%), Principessa (CECIPSSA, 10%), WebContinental (EMCASA, R$ 30 em eletros Gallant) e Kokeshi (CECILIAM, 10%), e o código de recompensa da JOLSE (CECILIA, 5%), com os links do site principal sem alteração.
 - Cupom Gummy (GUMMYEMCASACOMCECILIA, 10% OFF), com o link do site principal sem alteração.
 - Cupom Blumi (MAUAD, 20% OFF), com o link do site principal sem alteração.
 - Cupom Philips Walita (WLEMCASACOMCECILIA, 12% OFF), com o link do site principal sem alteração.
@@ -44,6 +45,8 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ### Changed
 
+- Toda Up mostra 15% OFF com o chip "Tempo limitado"; Barbour's Beauty e Denavita voltam a 10%.
+- Hostinger vira link de indicação, sem código: a loja retirou o SONAR20 do carrinho e o link aplica os 20%.
 - Skelt sobe de 10% para 20% OFF (SKEMCASACOMCECILIA).
 - Barbour's Beauty sobe para 15% OFF (compras a partir de R$ 59,90) e Denavita para 12% OFF.
 - Starlink: o bônus de indicação para quem assina pela primeira vez cai de R$ 200 para R$ 100.
