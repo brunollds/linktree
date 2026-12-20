@@ -20,7 +20,7 @@ permissions:
 jobs:
   deploy:
     # Pinned so the ubuntu-latest move to Ubuntu 26 can't change the deploy environment unannounced.
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 15
     env:
       YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
