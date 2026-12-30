@@ -43,6 +43,8 @@ export interface BrandLinks {
   jolse: string;
   webContinental: string;
   kokeshi: string;
+  apice: string;
+  lescent: string;
   gummy: string;
   walita: string;
   lamazonie: string;
@@ -138,6 +140,8 @@ export const brandLinks: BrandLinks = {
   jolse: 'https://jolse.com/',
   webContinental: 'https://www.webcontinental.com.br/?utm_medium=emcasacomcecilia&utm_campaign=inbazz',
   kokeshi: 'https://kokeshi.gogroup.com.br/emcasacomcecilia',
+  apice: 'https://apice.gogroup.com.br/emcasacomcecilia',
+  lescent: 'https://lescent.gogroup.com.br/emcasacomcecilia',
   gummy: 'https://www.gummy.com.br/',
   walita: 'https://www.walita.com.br/?utm_content=WLEMCASACOMCECILIA&utm_source=eless&utm_medium=afiliados',
   lamazonie: 'https://www.lamazonie.com.br/',

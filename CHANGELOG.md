@@ -8,6 +8,8 @@ O formato segue [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o 
 
 ### Added
 
+- Cupons Ápice e Lescent (EMCASA, 15% OFF), com os links do site principal sem alteração.
+- Percentuais conferidos no checkout em 30/12: Gocase cai para 10% (sem mínimo), BioBio passa a "até 24%" (só em compra maior), BOLD, Pink Cheeks e Rituária sobem para 15%, e o aumento temporário da Simple Organic vai de 10% para 15%.
 - Cupons GearUP (SONAR10, 10%), Principessa (CECIPSSA, 10%), WebContinental (EMCASA, R$ 30 em eletros Gallant) e Kokeshi (CECILIAM, 10%), e o código de recompensa da JOLSE (CECILIA, 5%), com os links do site principal sem alteração.
 - Cupom Gummy (GUMMYEMCASACOMCECILIA, 10% OFF), com o link do site principal sem alteração.
 - Cupom Blumi (MAUAD, 20% OFF), com o link do site principal sem alteração.
